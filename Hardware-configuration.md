@@ -19,3 +19,5 @@ In this schematic, I'm using a 2 channel relay module. You can use with as many 
 5. Connect the relay module to your door's unlock mechanism. You may wish to get a project box to set all the components inside.
 
 6. Done! Continue with the rest of the [setup guide](https://github.com/kerk12/PiLock/wiki/Setup-and-Install).
+
+Report any issues to the [PiLock_UnlockScripts](https://github.com/kerk12/PiLockUnlockScripts) project.
